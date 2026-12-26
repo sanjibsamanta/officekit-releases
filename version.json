@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "version_code": 100,
+  "notes": "Initial cross-platform release (PDF Tools, Image Tools, Banner & Poster Studio).",
+  "downloads": {
+    "Windows": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_Setup.exe",
+    "Darwin": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_macOS.dmg",
+    "Linux": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_Linux.AppImage"
+  },
+  "release_url": "https://github.com/sanjibsamanta/officekit-releases/releases/latest"
+}
