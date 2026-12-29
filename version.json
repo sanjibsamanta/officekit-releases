@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "version_code": 100,
-  "notes": "Initial cross-platform release (PDF Tools, Image Tools, Banner & Poster Studio).",
+  "version": "1.0.1",
+  "version_code": 101,
+  "notes": "Added RSA-2048 licensing, 7-day free trial lock, live device status, improved small-screen responsive layouts, Wi-Fi File Transfer, and multi-language offline OCR (English, Bengali, Hindi).",
   "downloads": {
     "Windows": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_Setup.exe",
     "Darwin": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_macOS.dmg",
