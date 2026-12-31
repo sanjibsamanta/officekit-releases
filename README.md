@@ -2,7 +2,7 @@
 
 **OfficeKit** is a 100% offline, private desktop suite for **Windows, macOS, and Linux** — featuring 34+ tools including PDF editing/merging/splitting, Word/Excel/PowerPoint conversion, AI background removal, multi-language offline OCR (English, Bengali, Hindi), high-speed Wi-Fi file transfer, QR/barcode generation, and a Canva-style Banner & Poster Studio with 300 DPI panel printing.
 
-## Download Latest Release (`v1.0.1`)
+## Download Latest Release (`v1.0.2`)
 
 Visit the [Releases Page](https://github.com/sanjibsamanta/officekit-releases/releases/latest) or our official website [plantxl.in/officekit](https://plantxl.in/officekit/downloads) to download the installer for your system:
 

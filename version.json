@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "version_code": 101,
-  "notes": "Added RSA-2048 licensing, 7-day free trial lock, live device status, improved small-screen responsive layouts, Wi-Fi File Transfer, and multi-language offline OCR (English, Bengali, Hindi).",
+  "version": "1.0.2",
+  "version_code": 102,
+  "notes": "Upgraded AI Background Remover (silueta.onnx with 2-pass edge refinement), added Smart PDF to Word Exact Layout Mode with auto-routing and 22-inch page scaling, simplified Conversion Mode dropdowns, fixed Quick Download and Save As file extensions across all tools, and improved DOCX preview.",
   "downloads": {
     "Windows": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_Setup.exe",
     "Darwin": "https://github.com/sanjibsamanta/officekit-releases/releases/latest/download/OfficeKit_macOS.dmg",
